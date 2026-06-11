@@ -1,0 +1,97 @@
+{
+  "pf2e-extempore-effects": {
+    "hiddenFromPlayerText": "플레이어에게 숨김?",
+    "openSheetInstructionShift": "[Shift + 좌클릭] 시트 열기",
+    "openSheetInstructionCtrl": "[Ctrl + 좌클릭] 시트 열기",
+    "contextMenuExtemporeEffect": "즉석 효과",
+    "contextMenuApplyEffect": "효과 적용",
+    "addedPrefixToExpendedEffectName": "소모: ",
+    "addedPrefixToEffectName": "효과: ",
+    "addedPrefixToEffectDescription": "<h2>(생성된 효과)</h2>\n",
+    "addedPrefixWithOriginToEffectDescription": "<h2>(다음에서 생성된 효과: {ORIGIN})</h2>\n",
+    "effectForRecharge": "재충전",
+    "nameOfQuickUntitledEffect": "Quick_untitled_effect",
+    "stageN": "{n}단계",
+    "descriptionOfQuickUntitledEffect": "<h2>(생성된 효과)</h2>\n여기에 원하는 내용을 자유롭게 입력하세요!",
+    "settings": {
+      "randomize-image-if-default": {
+        "name": "기본 이미지 대신 무작위 이미지 사용",
+        "hint": "기본값: 켜짐. 행위자가 없거나 기본 아트인 메시지에서 효과를 생성할 때, 아이템이 기본 아트라면 무작위 컬러풀 효과 이미지를 대신 선택합니다."
+      },
+      "hidden-by-default": {
+        "name": "기본적으로 식별되지 않은 효과로 생성",
+        "hint": "기본값: 꺼짐. GM이 이 모듈로 효과를 만들 때 \"식별 불가(비밀)\" 상태로 만들지 않습니다. 효과를 만들 때 Ctrl/Alt를 누르면 이 동작이 반전됩니다(기본적으로 비밀 처리)."
+      },
+      "quick-add-empty-effect": {
+        "name": "빈 효과 빠르게 추가",
+        "hint": "무작위 아이콘으로 새 사용자 정의 효과를 만들어 현재 선택된 토큰에 적용합니다"
+      },
+      "open-effect-sheet-shortcut": {
+        "name": "효과 시트 열기 단축키",
+        "hint": "비활성화하지 않으면 즉석 효과 생성 시 또는 효과 패널에서 효과 시트를 여는 데 사용할 수 있습니다.",
+        "choice_shift_left_click": "Shift + 좌클릭",
+        "choice_ctrl_left_click": "Ctrl + 좌클릭",
+        "choice_disabled": "비활성화"
+      },
+      "notifications-for-expired-effects": {
+        "name": "효과 만료 알림",
+        "hint": "효과가 만료될 때 알림과 채팅 메시지를 표시해 알려줍니다",
+        "choice_all_effects": "모든 효과",
+        "choice_only_unidentified": "비밀(식별 불가) 효과만",
+        "choice_disabled": "비활성화"
+      },
+      "notifications-sound-for-expired-effects": {
+        "name": "효과 만료 알림 사운드",
+        "hint": "효과가 만료되고 알림이 켜져 있을 때 사운드를 재생합니다."
+      },
+      "notifications-pause-for-expired-effects": {
+        "name": "첫 번째 만료 효과까지만 시간을 진행",
+        "hint": "첫 번째로 만료되는 효과 시점까지만 시계를 진행하고, 계속 진행 또는 취소를 묻는 다이얼로그를 표시합니다."
+      },
+      "short-stage-badge": {
+        "name": "효과 배지에서 \"2단계\"를 \"[2/6]\" 같은 짧은 형식으로 표시"
+      }
+    },
+    "errorMultipleTokensCustomEffect": "사용자 정의 새 효과를 적용하려면 토큰 하나를 선택해야 합니다.",
+    "errorNoTokensSelected": "효과를 적용하려면 토큰을 선택해야 합니다.",
+    "errorItemNotFound": "PF2e 메시지에서 아이템을 찾을 수 없습니다.",
+    "dialog": {
+      "expiredEffects": {
+        "title": "시간 부분 진행 완료:",
+        "content": {
+          "header": "시간이 부분적으로 진행되었으며, 다음 효과가 만료되어 멈췄습니다:",
+          "message-time": "시계가 다음 만큼만 진행되었습니다:",
+          "message-continue": "남은 시간 동안 계속 진행하시겠습니까?"
+        },
+        "buttons": {
+          "revertBack": "이전 시간으로 되돌리기",
+          "stopHere": "여기서 멈추기",
+          "continueForward": "계속 진행"
+        }
+      }
+    },
+    "time": {
+      "second": "초",
+      "seconds": "초",
+      "minute": "분",
+      "minutes": "분",
+      "hour": "시간",
+      "hours": "시간",
+      "day": "일",
+      "days": "일",
+      "week": "주",
+      "weeks": "주"
+    },
+    "durationTextPatterns": {
+      "sustained_ifExact": "지속",
+      "unlimited_ifExact": "무제한",
+      "unlimited2_ifExact": "변동",
+      "encounter_ifExact": "조우가 끝날 때까지",
+      "encounter_ifIncludes": " 이상",
+      "1round_ifExact": "당신의 다음 차례 시작까지",
+      "1round_ifIncludes": "1라운드 동안",
+      "2rounds_ifIncludes": "다음 차례",
+      "1day_ifIncludes": "일일 준비"
+    }
+  }
+}

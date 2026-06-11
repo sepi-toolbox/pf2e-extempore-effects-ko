@@ -295,9 +295,9 @@ const onUpdateWorldTime_Wrapper = (wrapped, ...args) => {
       console.log(`${MODULE_NAME} | ${effect.name} expired now!  ID = ${effect.id}`)
       const actor = effect.actor
       const stashedEffectJSON = effect.toJSON()
-      ui.notifications.info(`${isSecretEffect ? 'Secret effect' : 'Effect'} expired, see chat!    (${effect.name})`)
+      ui.notifications.info(`${isSecretEffect ? '비밀 효과' : '효과'}가 만료되었습니다. 채팅 확인!    (${effect.name})`)
       // post effect description again (it's usually helpful)
-      const effTypeName = isSecretEffect ? 'Secret effect' : 'Effect'
+      const effTypeName = isSecretEffect ? '비밀 효과' : '효과'
       const badge = effect.system.badge
       effect.toMessage(undefined, { rollMode: isSecretEffect ? 'gmroll' : undefined }).then(() => {
         // post special message explaining what just happened and adding a button to undo it if the effect was removed
@@ -305,18 +305,18 @@ const onUpdateWorldTime_Wrapper = (wrapped, ...args) => {
           user: game.user.id,
           speaker: { alias: 'Extempore Effects' },
           content: `
-<h3>${effTypeName} expired!</h3>
-<div><b>Name:</b> ${effect.name}</div>
-<div><b>Actor:</b> ${actor.name}</div>
-<div><b>Expired:</b> ${golS}</div>
-<div><b>After duration:</b> ${durS}</div>
+<h3>${effTypeName} 만료!</h3>
+<div><b>이름:</b> ${effect.name}</div>
+<div><b>행위자:</b> ${actor.name}</div>
+<div><b>만료 시각:</b> ${golS}</div>
+<div><b>지속 시간:</b> ${durS}</div>
 ` + (badge ? `
-<div><b>Badge:</b> ${badge.label ? badge.label : badge.value}</div>
+<div><b>배지:</b> ${badge.label ? badge.label : badge.value}</div>
 ` : ``) + `
 ` + (willExpirationDeleteEffects ? `
 <br/>
-<button id="extempore-reapply">Reapply ${effect.name} to ${actor.name}?</button>
-<div>(This button will stop working after a refresh)</div>
+<button id="extempore-reapply">${actor.name}에게 ${effect.name} 다시 적용?</button>
+<div>(새로고침 후에는 이 버튼이 동작하지 않습니다)</div>
 ` : ``),
           flags: { core: { canPopout: true } },
           whisper: isSecretEffect ? ChatMessage.getWhisperRecipients('GM') : [],
@@ -424,7 +424,7 @@ const quickAddEmptyEffect = async () => {
     const effect = createEmptyEffect()
     const token = tokens[0]
     if (!token.actor) {
-      ui.notifications.error(`Token "${token.name}" has no actor, and so cannot have an effect.`)
+      ui.notifications.error(`토큰 "${token.name}"에 행위자가 없어 효과를 적용할 수 없습니다.`)
       return
     }
     const effectItems = await token.actor.createEmbeddedDocuments('Item', [effect])
@@ -549,7 +549,7 @@ const _getEntryContextOptions_Wrapper = (wrapped) => {
         }
         for (const token of tokens) {
           if (!token.actor) {
-            ui.notifications.error(`Token "${token.name}" has no actor, and so cannot have an effect.`)
+            ui.notifications.error(`토큰 "${token.name}"에 행위자가 없어 효과를 적용할 수 없습니다.`)
             continue
           }
           const effectItems = await token.actor.createEmbeddedDocuments('Item', [effect])
@@ -585,7 +585,7 @@ const _getEntryContextOptions_Wrapper = (wrapped) => {
         }
         for (const token of tokens) {
           if (!token.actor) {
-            ui.notifications.error(`Token "${token.name}" has no actor, and so cannot have an effect.`)
+            ui.notifications.error(`토큰 "${token.name}"에 행위자가 없어 효과를 적용할 수 없습니다.`)
             continue
           }
           await token.actor.createEmbeddedDocuments('Item', [item.toObject()])

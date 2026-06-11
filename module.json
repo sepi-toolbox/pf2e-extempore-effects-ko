@@ -1,7 +1,7 @@
 {
   "id": "pf2e-extempore-effects",
-  "title": "pf2E Extempore Effects",
-  "description": "Allows creating temporary Effects from chat messages, to easily mark tokens as affected by a spell/action/item that doesn't normally have embedded effects.",
+  "title": "pf2E Extempore Effects (한국어)",
+  "description": "PF2e 시스템용 채팅 메시지에서 임시 효과를 즉석에서 생성해 토큰에 적용하는 모듈 — 일반적으로 자동화 효과가 없는 주문/액션/아이템을 토큰에 손쉽게 표시할 수 있습니다. (한국어 번역본)",
   "version": "1.13.1",
   "compatibility": {
     "minimum": "14",
@@ -43,11 +43,16 @@
       "lang": "pl",
       "name": "polski",
       "path": "lang/pl.json"
+    },
+    {
+      "lang": "ko",
+      "name": "한국어",
+      "path": "lang/ko.json"
     }
   ],
-  "url": "https://github.com/shemetz/pf2e-extempore-effects",
-  "manifest": "https://github.com/shemetz/pf2e-extempore-effects/raw/master/module.json",
-  "download": "https://github.com/shemetz/pf2e-extempore-effects/archive/master.zip",
+  "url": "https://github.com/sepi-toolbox/pf2e-extempore-effects-ko",
+  "manifest": "https://raw.githubusercontent.com/sepi-toolbox/pf2e-extempore-effects-ko/main/module.json",
+  "download": "https://github.com/sepi-toolbox/pf2e-extempore-effects-ko/archive/refs/heads/main.zip",
   "readme": "https://github.com/shemetz/pf2e-extempore-effects/blob/master/Readme.md",
   "changelog": "https://github.com/shemetz/pf2e-extempore-effects/blob/master/Changelog.md",
   "license": "https://github.com/shemetz/pf2e-extempore-effects/blob/master/License.txt",
